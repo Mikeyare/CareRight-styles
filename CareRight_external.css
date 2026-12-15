@@ -1,3 +1,7 @@
+:root {
+    --portal-primary: #fff;
+}
+
 .navbar-default .navbar-collapse, .navbar-default {
     background-color: #fff !important;
     }
